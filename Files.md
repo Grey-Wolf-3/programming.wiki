@@ -1,15 +1,13 @@
-Files
------
+## Files
 
 In order to read and write files, Java insists to catch IO exceptions.
-Without having a try - catch statement there will be compiler error.
+Without having a 'try-catch' statement there will be a compiler error.
 
-==========
-FileReader:
-==========
+### FileReader:
+
 Class for reading character files;
 
-Constructors:
+**Constructors:**
 - FileReader(String fileName)
 - FileReader(File file)
 - FileReader(FileDescriptor fd)
@@ -19,9 +17,9 @@ Methods:
 
 FileWriter:
 
-===============
+
 BufferedReader:
-===============
+
 BufferedReader(Reader in): creates buffering character input stream with defaul-sized input buffer.
 BufferedReader(Reader in, int sz) : creates buffering character input stream with sz-sized input buffer.
 
